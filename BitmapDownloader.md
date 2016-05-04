@@ -152,3 +152,9 @@ In a stressed environment, it is important that the component behaves properly, 
   * optimization: invoking many times that component, and especially for the same `View` for different URLs or for the same URL, should not incur useless operations, like retrieving the actual bitmap from the persistence, from the Internet, like binding the bitmap to the view ;
   * end-user experience: no matter how the end-user interacts with the User Interface, his screen should be always as much as possible up-to-date regarding the displayed images.
   * memory conservation: because an application may display a huge bunch of bitmaps, it is very important that it does not get saturated by its caching system. The component can be split into several instances, and each instance can state how it should behave regarding the memory consumption, through a memory low/high water mark mechanism.
+
+## Additional Resources ##
+
+ * You may find a presentation (in French) [on SlideShare](http://fr.slideshare.net/parisandroidug/20120308-droid4mepaug-presentation), which is a bit out-of-date, but which provides the overview and how to get started.
+ * The [JavaDoc] (http://smartnsoft.github.io/droid4me/javadoc/com/smartnsoft/droid4me/download/BitmapDownloader.html) remains the reference and is your best friend.
+ * The source code will allow you to understand how it works internally.
